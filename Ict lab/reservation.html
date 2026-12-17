@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservation | Urban Bite</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reservation.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <svg class="logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 2v7c0 1.1.9 2 2 2h3a2 2 0 0 0 2-2V2"></path>
+          <path d="M7.5 2v20"></path>
+          <path d="M17.5 2a3.5 4.5 0 1 0 0 9 3.5 4.5 0 1 0 0-9Z"></path>
+          <path d="M17.5 11v11"></path>
+        </svg>
+        Urban<span>Bite</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html" class="active">Reservation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE BANNER -->
+  <section class="reservation-banner">
+    <div class="container banner-content">
+      <div class="banner-eyebrow">
+        <span class="banner-line"></span>
+        <span class="banner-tag">Save Your Seat</span>
+        <span class="banner-line"></span>
+      </div>
+      <h1>Book a Table</h1>
+      <p>Reserve your spot in advance for family dinners, hangouts, and weekend celebrations.</p>
+    </div>
+  </section>
+
+  <!-- RESERVATION FORM & INFO -->
+  <section class="reservation-section">
+    <div class="container two-col">
+      <div class="form-card">
+        <span class="tag">Online Booking</span>
+        <h2>Reserve Your Table</h2>
+        <p class="form-sub">Fill in your details below and we will have your table ready on arrival.</p>
+
+        <form action="#" method="post">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="full-name">Full Name</label>
+              <input type="text" id="full-name" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+92 300 1234567" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+              <select id="guests" name="guests" required>
+                <option value="2">2 Guests</option>
+                <option value="4" selected>4 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="8">8 Guests</option>
+                <option value="10">10+ Group Table</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-date">Preferred Date</label>
+              <input type="date" id="res-date" name="date" required>
+            </div>
+            <div class="form-group">
+              <label for="res-time">Preferred Time</label>
+              <select id="res-time" name="time" required>
+                <option value="13:00">01:00 PM (Lunch)</option>
+                <option value="15:00">03:00 PM (Afternoon)</option>
+                <option value="19:00">07:00 PM (Dinner)</option>
+                <option value="20:30" selected>08:30 PM (Prime Dinner)</option>
+                <option value="22:00">10:00 PM (Late Night)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="occasion">Special Requests (Optional)</label>
+            <textarea id="occasion" name="notes" rows="3" placeholder="Birthday setup, window seating, high chair, or dietary notes..."></textarea>
+          </div>
+
+          <button type="submit" class="btn">Confirm Reservation</button>
+        </form>
+      </div>
+
+      <div class="info-side">
+        <div class="res-img-div">
+          <img class="res-img" src="images/restaurant.jpg" alt="Urban Bite dining table">
+          <div class="img-overlay-box">
+            <p><strong>15 min</strong> Grace Hold</p>
+          </div>
+        </div>
+
+        <div class="hours-box">
+          <span class="tag">Dining Hours</span>
+          <h3>Plan Your Visit</h3>
+          <ul class="hours-list">
+            <li><span>Monday – Thursday</span><strong>11:00 AM – 12:00 AM</strong></li>
+            <li><span>Friday – Saturday</span><strong>11:00 AM – 01:00 AM</strong></li>
+            <li><span>Sunday</span><strong>12:00 PM – 12:00 AM</strong></li>
+          </ul>
+          <p class="note">For parties larger than 12 guests, call us directly at <strong>+92 300 1234567</strong> so we can arrange joined seating.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERKS STRIP -->
+  <section class="bg-cream">
+    <div class="container">
+      <div class="title">
+        <span class="tag">Why Book Ahead</span>
+        <h2>Smooth Dining <span>Experience</span></h2>
+        <div class="accent-line"></div>
+      </div>
+      <div class="grid-3">
+        <div class="perk-card">
+          <div class="perk-icon">⚡</div>
+          <h3>Zero Wait Time</h3>
+          <p>Walk straight to your reserved table even during busy weekend dinner hours.</p>
+        </div>
+        <div class="perk-card">
+          <div class="perk-icon">🎂</div>
+          <h3>Group &amp; Birthday Ready</h3>
+          <p>Let us know in advance and we will arrange comfortable group seating for your celebration.</p>
+        </div>
+        <div class="perk-card">
+          <div class="perk-icon">🍔</div>
+          <h3>Freshly Timed Orders</h3>
+          <p>Your burgers, pizzas, and platters hit the grill right when your table is seated.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="page-cta">
+    <div class="container">
+      <h2>Want To Check The Dishes First?</h2>
+      <p>Browse our full menu of burgers, pizzas, grill bowls, and desserts.</p>
+      <a href="menu.html" class="cta-btn">Explore Menu</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h3>Urban<span style="color:#e8281a">Bite</span></h3>
+        <p>Fresh burgers, pizza and desserts made with love. Come hungry, leave happy!</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="index.html"><arrow>❯</arrow> Home</a></li>
+          <li><a href="menu.html"><arrow>❯</arrow> Menu</a></li>
+          <li><a href="about.html"><arrow>❯</arrow> About</a></li>
+          <li><a href="gallery.html"><arrow>❯</arrow> Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Help</h3>
+        <ul>
+          <li><a href="reservation.html"><arrow>❯</arrow> Reservation</a></li>
+          <li><a href="contact.html"><arrow>❯</arrow> Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit Us</h3>
+        <p>Blue Area, Islamabad<br>+92 300 1234567<br>hello@urbanbite.pk<br>Open daily 11 AM - 12 AM</p>
+      </div>
+    </div>
+    <p class="copy">&copy; 2026 Urban Bite. Made for ICT Lab Project.</p>
+  </footer>
+
+</body>
+</html>
