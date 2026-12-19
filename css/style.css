@@ -127,10 +127,10 @@ header nav ul a:hover, header nav ul a.active {
    2. HERO SECTION
    ===================================================== */
 .hero {
-  margin-top: -100px; /* Pulls the hero section up behind the header */
-  padding-top: 250px; /* Pushes hero text down so it doesn't overlap the header */
+  margin-top: -105px; 
+  padding-top: 250px; 
   padding-bottom: 90px;
-  min-height: 100vh; /* Expands the hero background image to fill the screen */
+  min-height: 100vh; 
   position: relative;
   background: linear-gradient(rgba(26, 26, 26, 0.78), rgb(26, 26, 26)), url("../images/restaurant.jpg") center / cover no-repeat;
   color: var(--white);
